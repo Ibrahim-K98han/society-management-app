@@ -1,0 +1,74 @@
+class KImages {
+  static const String appLogo = 'assets/images/logo.png';
+  static const String splashBg = 'assets/images/sp_bg.png';
+  static const String one = 'assets/images/onboar_one.png';
+  static const String two = 'assets/images/onboard_two.png';
+  static const String three = 'assets/images/onboar_three.png';
+  static const String four = 'assets/images/onboard_four.png';
+  static const String logo = 'assets/images/app_logo.svg';
+  static const String placeholder = 'assets/images/placeholder.png';
+  static const String exitFromAppIcon = 'assets/icons/logout.svg';
+  static const String search = 'assets/icons/search.svg';
+  static const String profileImg = 'assets/images/profile_img.png';
+  static const String v1 = 'assets/images/v1.png';
+  static const String v2 = 'assets/images/v2.png';
+  static const String v3 = 'assets/images/v3.png';
+  static const String banner = 'assets/images/banner.png';
+  static const String s1 = 'assets/images/s1.png';
+  static const String s2 = 'assets/images/s2.png';
+  static const String s3 = 'assets/images/s3.png';
+  static const String r1 = 'assets/images/r1.png';
+  static const String r2 = 'assets/images/r2.png';
+  static const String r3 = 'assets/images/r3.png';
+  static const String p1 = 'assets/images/p1.png';
+  static const String p2 = 'assets/images/p2.png';
+  static const String p3 = 'assets/images/p3.png';
+  static const String event = 'assets/images/event.png';
+  static const String slider1 = 'assets/images/slider1.png';
+  static const String slider2 = 'assets/images/slider2.png';
+  static const String nid = 'assets/images/nid.png';
+  static const String qrCode = 'assets/images/qu_code.png';
+  static const String gmail = 'assets/images/gmail.png';
+  static const String whatsapp = 'assets/images/whatsapp.png';
+  static const String payments = 'assets/images/payment.png';
+  static const String addVisitor = 'assets/icons/add_visitor.svg';
+  static const String payment = 'assets/icons/payment.svg';
+  static const String alert = 'assets/icons/alert.svg';
+  static const String location = 'assets/icons/location.svg';
+  static const String bed = 'assets/icons/bed.svg';
+  static const String view = 'assets/icons/view.svg';
+  static const String calendar = 'assets/icons/calendar.svg';
+  static const String time = 'assets/icons/time.svg';
+  static const String notification = 'assets/icons/notification.svg';
+  static const String arrowBack = 'assets/icons/arrow-narrow-left.svg';
+  static const String add = 'assets/icons/add-circle.svg';
+  static const String share = 'assets/icons/share.svg';
+  static const String viewDet = 'assets/icons/view_det.svg';
+  static const String refresh = 'assets/icons/refresh.svg';
+  static const String edit = 'assets/icons/edit.svg';
+  static const String camera = 'assets/icons/camera.svg';
+  static const String filter = 'assets/icons/filter-horizontal.svg';
+  static const String handBag = 'assets/icons/hand_bag.svg';
+  static const String brand = 'assets/icons/brand.svg';
+  static const String trash = 'assets/icons/trash.svg';
+
+  ///BottomNavBar Icon
+  static const String home = 'assets/icons/home.svg';
+  static const String homeActive = 'assets/icons/home_active.svg';
+  static const String save = 'assets/icons/save.svg';
+  static const String saveActive = 'assets/icons/save_active.svg';
+  static const String booking = 'assets/icons/booking.svg';
+  static const String bookingActive = 'assets/icons/booking_active.svg';
+  static const String message = 'assets/icons/message.svg';
+  static const String messageActive = 'assets/icons/message_active.svg';
+  static const String profile = 'assets/icons/profile.svg';
+  static const String profileActive = 'assets/icons/profile_active.svg';
+  static const String reply = 'assets/icons/reply.svg';
+
+  /// Home Top Icon
+  static const String shop = 'assets/icons/shop.svg';
+  static const String services = 'assets/icons/services.svg';
+  static const String book = 'assets/icons/book.svg';
+  static const String property = 'assets/icons/property.svg';
+  static const String myBills = 'assets/icons/my_bills.svg';
+}
